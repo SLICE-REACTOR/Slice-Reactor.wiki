@@ -17,12 +17,12 @@ Just specifying public/js will generate docs for the bundle file. You can exclud
 
 ## Generating docs
 
-### from a local install
+#### From a local install
 	./node_modules/.bin/docco-husky server.js server-config.js public/js server
 	
-### with a project name
+#### With a project name
 	./node_modules/.bin/docco-husky -name "My Project" server.js server-config.js public/js server
 	
-#### with global install
+#### With global install
 	docco-husky -name "My Project" server.js server-config.js public/js server
 
